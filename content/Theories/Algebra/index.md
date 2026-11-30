@@ -19,6 +19,8 @@ tags:
 - [[Theories/Algebra/ResidualRepresentation|Residual Representation]]
 - [[Theories/Algebra/RepresentationExtension|Representation Extension]]
 - [[Theories/Algebra/ContinuousFirstCohomology|Continuous First Cohomology]]
+- [[Theories/Algebra/UnramifiedCohomology|Unramified Cohomology]]
+- [[Theories/Algebra/SemidirectProduct|Semidirect Product]]
 - [[Theories/Algebra/AbsoluteIrreducibility|Absolute Irreducibility]]
 
 ## Elliptic Curves

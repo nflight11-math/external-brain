@@ -72,6 +72,10 @@ $$
 
 한편 어떤 cocycle이 coboundary인지 판정할 때 integral coefficients에서는 $a\in\mathbb Z_\ell$을, rational coefficients에서는 $a\in\mathbb Q_\ell$을 허용한다. 이 차이와 [[Theories/Algebra/RepresentationExtension#Integral and Rational Splittings|splitting]]의 관계는 [[Exercise/GaloisGPT/galois_representation_exercise_261116#Problem 3. Rational and Integral Splittings|Problem 3]]에서 다룬다.
 
+## Unramified Cohomology
+
+Restriction, trivial subgroup action 아래의 inflation 및 local inertia에 대한 unramified classes의 정의는 [[Theories/Algebra/UnramifiedCohomology|Unramified Cohomology]]를 참조한다. Finite-level cocycles를 구성할 때 사용하는 group은 [[Theories/Algebra/SemidirectProduct|Semidirect Product]]에 정의되어 있다. 관련 증명과 계산은 [[Exercise/GaloisGPT/galois_representation_exercise_261123|Inertia and Unramified First Cohomology: Exercises]]에서 다룬다.
+
 ## Exercises
 
 - [[Exercise/GaloisGPT/galois_representation_exercise_261116#Problem 1. Extensions and Cocycles|Problem 1]]: Upper triangular action에서 cocycle을 얻고 lift의 선택을 비교한다.

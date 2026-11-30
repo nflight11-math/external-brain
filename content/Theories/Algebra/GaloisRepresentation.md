@@ -83,6 +83,15 @@ $K=\mathbb Q$이고 $v$가 prime number $p$에 대응하면 **unramified at** $p
 Local field $K_v$의 representation에 대해서도 $I_v=\operatorname{Gal}(\overline{K_v}/K_v^{\mathrm{nr}})$ 위의 작용이 trivial하다는 조건으로 unramified를 정의한다.
 여기서 $K_v^{\mathrm{nr}}$는 $K_v$의 [[Theories/Algebra/LocalField#Maximal Unramified Extension|maximal unramified extension]]이며, global $I_v$와 local inertia group은 $D_v\cong G_{K_v}$를 통해 동일시한다.
 
+### Inertia Invariants
+
+Local field $K/\mathbb Q_p$의 residue field를 $k$라 쓰고, $G_K\to G_k$와 $I_K$는 [[Theories/Algebra/LocalField#Inertia and the Residue Galois Group|local inertia의 exact sequence]]를 따른다. $R=\mathbb Z_\ell$ 또는 $\mathbb Q_\ell$이고 $M$이 continuous $G_K$-action을 갖는 finite free $R$-module이면, integral coefficients에서도 unramified를 $I_K$의 action이 trivial하다는 조건으로 정의한다.
+
+> [!abstract] Definition (Inertia invariants)
+> **Inertia invariants**는 $M^I=M^{I_K}:=\{m\in M:i m=m\text{ for every }i\in I_K\}$이다. 이는 모든 inertia elements가 고정하는 vectors의 $R$-submodule이다.
+
+$F\in G_k$의 **lift**는 projection 아래에서 $F$로 보내지는 원소 $\widetilde F\in G_K$를 뜻한다. $M^I$의 stability와 그 위의 Frobenius action은 [[Exercise/GaloisGPT/galois_representation_exercise_261123#Problem 1. Inertia Invariants and Frobenius|Problem 1]]에서 다룬다. Cohomology classes에 대한 별도의 unramified 조건은 [[Theories/Algebra/UnramifiedCohomology|Unramified Cohomology]]를 참조한다.
+
 ### Relation to Extensions
 
 > [!abstract] Proposition

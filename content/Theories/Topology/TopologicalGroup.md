@@ -190,3 +190,20 @@ aliases:
 > 반대로 $a$가 unit이 아니면 $a\in p\mathbb Z_p$이다.
 > 따라서 $\langle a\rangle\subseteq p\mathbb Z_p$이고, $p\mathbb Z_p$는 proper closed subgroup이므로 $\overline{\langle a\rangle}\subseteq p\mathbb Z_p\neq\mathbb Z_p$이다.
 > 따라서 $a$는 topological generator가 아니다. $\square$
+
+## Quotient Groups and Quotient Topology
+
+$G$를 topological group, $N$을 normal subgroup이라 하고 $\pi:G\to G/N$을 canonical projection이라 하자.
+
+> [!abstract] Definition (Quotient topology)
+> $U\subset G/N$가 open일 필요충분조건을 $\pi^{-1}(U)$가 $G$에서 open인 것으로 정한다. 이를 **quotient topology**라 한다. 이 topology를 부여한 $\pi$는 continuous surjection이며 quotient map이다.
+
+이 topology에서 $G/N$은 topological group이다. $N$이 closed이면 $G/N$은 Hausdorff이고, $G$가 profinite이며 $N$이 closed이면 $G/N$도 profinite이다.
+
+> [!abstract] Proposition (Descent of continuous maps)
+> Topological space $X$와 각 coset $gN$에서 일정한 함수 $f:G\to X$가 주어지면 $f=\bar f\circ\pi$인 유일한 함수 $\bar f:G/N\to X$가 존재한다. 이때 $\bar f$가 연속임과 $f$가 연속임은 동치이다.
+
+> [!done]- 증명
+> $\bar f(gN)=f(g)$로 정의한다. Coset에서 일정하므로 well-defined이고, $\pi$가 surjective이므로 유일하다. Open subset $U\subset X$에 대해 $f^{-1}(U)=\pi^{-1}(\bar f^{-1}(U))$이다. Quotient topology의 정의에 의해 오른쪽이 open임과 $\bar f^{-1}(U)$가 open임은 동치이다.
+
+이 명제는 group homomorphism에 한정되지 않는다. Quotient group 위로 내려가는 cocycle의 연속성에도 적용된다. 관련 문제는 [[Exercise/GaloisGPT/galois_representation_exercise_261123#Problem 1. Inertia Invariants and Frobenius|inertia invariants]]와 [[Exercise/GaloisGPT/galois_representation_exercise_261123#Problem 2. Unramified Cohomology Classes|inflation and restriction]]을 참조한다.

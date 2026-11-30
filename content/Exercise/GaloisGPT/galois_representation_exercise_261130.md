@@ -1,0 +1,62 @@
+---
+title: "Galois Representation Exercises #4"
+date: 2026-11-30
+tags:
+  - exercise
+  - galois-representation
+  - local-fields
+  - galois-cohomology
+---
+
+## Notation
+
+$p\ne\ell$을 primes, $K/\mathbb Q_p$를 finite extension, $k=\mathbb F_q$를 그 residue field라 하자. Algebraic closure $\overline K$와 valuation의 extension을 고정하고 $G_K=\operatorname{Gal}(\overline K/K)$라 쓴다. $I_K$ 및 projection $\pi:G_K\to G_k$는 [[Theories/Algebra/LocalField#Inertia and the Residue Galois Group|local inertia의 exact sequence]]를 따른다. 해당 절의 $G_K/I_K\cong G_k$와 [[Theories/Algebra/LocalField#Maximal Unramified Extension|$G_k\cong\widehat{\mathbb Z}$]]는 증명 없이 사용한다. Quotient에는 [[Theories/Topology/TopologicalGroup#Quotient Groups and Quotient Topology|quotient topology]]를 사용한다. $F\in G_k$는 $x\mapsto x^q$로 작용하는 arithmetic Frobenius이다.
+
+$R=\mathbb Z_\ell$ 또는 $\mathbb Q_\ell$이고 coefficient modules에는 $\ell$-adic topology를 사용한다. Representations는 연속이라고 가정한다. Unramified representation과 $M^I$는 [[Theories/Algebra/GaloisRepresentation#Inertia Invariants|Inertia Invariants]]의 정의를, cocycles와 $\delta a(g)=ga-a$의 convention은 [[Theories/Algebra/ContinuousFirstCohomology|Continuous First Cohomology]]를 따른다.
+
+세 문제는 모두 이미 증명된 사실을 다룬다. 첫 회차의 $G_k\cong\widehat{\mathbb Z}$ 및 finite target에 대한 연속 homomorphism의 구성, 11월 9일 회차의 finite-level reduction과 inverse limit, [[Exercise/GaloisGPT/galois_representation_exercise_261116|직전 회차]]의 cocycle·coboundary·extension을 사용한다. 아직 풀지 않은 문항의 결론은 가정하지 않는다.
+
+## Problem 1. Inertia Invariants and Frobenius
+
+$V$를 finite-dimensional continuous $\mathbb Q_\ell$-representation of $G_K$라 하자.
+
+1. $V^I$가 $G_K$-stable subspace임을 증명하라. 특히 $g\in G_K$, $i\in I_K$, $v\in V^I$에 대해 $i(gv)=g((g^{-1}ig)v)$를 확인하고, 이 계산에서 normality가 쓰이는 위치를 설명하라.
+2. $V^I$ 위의 action이 연속 representation $G_k\to\operatorname{GL}_{\mathbb Q_\ell}(V^I)$를 정의함을 증명하라. 또한 $V^I$가 $V$ 안의 모든 unramified $G_K$-stable subspaces를 포함함을 증명하라.
+3. $F$의 lift $\widetilde F\in G_K$를 고를 때, $\widetilde F$의 $V^I$ 위의 action이 lift에 의존하지 않음을 증명하라. 여기서 정해지는 것은 $V$ 전체 위의 action인지, $V^I$ 위의 action인지 구별하라.
+
+> [!tip]- 힌트
+> $I_K$는 위 surjection의 kernel이다. Factorization의 연속성에는 quotient topology를 사용하라. 두 lifts의 quotient는 $I_K$에 속한다.
+
+## Problem 2. Unramified Cohomology Classes
+
+$M$을 unramified finite free $R$-representation of $G_K$라 하고, $G_k$-module로도 생각한다. $\operatorname{inf}$와 $\operatorname{res}$는 [[Theories/Algebra/UnramifiedCohomology#Inflation|inflation]] 및 [[Theories/Algebra/UnramifiedCohomology#Restriction|restriction]] maps를 뜻한다. 여기서는 $\pi:G_K\to G_k$와 $I_K\subset G_K$에 적용하며, $H^1_{\mathrm{unr}}(G_K,M)$는 [[Theories/Algebra/UnramifiedCohomology#Unramified Classes|Unramified Classes]]의 정의를 따른다.
+
+1. 두 maps가 well-defined $R$-linear maps임을 증명하라.
+2. $\operatorname{inf}$가 injective이고 그 image가 $\ker(\operatorname{res})$임을 증명하라. 특히 $I_K$의 action이 trivial일 때 $[z|_{I_K}]=0$으로부터 $z(i)=0$이 모든 $i\in I_K$에 대해 성립하는 이유를 설명하라.
+3. $R=\mathbb Q_\ell$, $M=\mathbb Q_\ell(\psi)$이고 $\psi|_{I_K}=1$이라고 하자. Continuous cocycle $z$가 주는 representation
+   $\rho_z(g)=\begin{pmatrix}\psi(g)&z(g)\\0&1\end{pmatrix}$
+   이 unramified일 필요충분조건이 $[z]\in H^1_{\mathrm{unr}}(G_K,M)$임을 증명하라. $z$를 cohomologous cocycle로 바꾸어도 이 조건이 변하지 않음을 직접 확인하라.
+
+> [!tip]- 힌트
+> $z|_{I_K}=0$이면 $z(gi)$를 계산하라. $G_K/I_K$로 내려간 함수의 연속성을 확인하라. $I_K$ 위의 모든 coboundaries는 어떤 함수인가?
+
+## Problem 3. Computing Cohomology from Frobenius
+
+$M$을 unramified finite free $\mathbb Z_\ell$-representation of $G_K$라 하고 $A\in\operatorname{Aut}_{\mathbb Z_\ell}(M)$를 $F$의 action이라 하자. $M_n=M/\ell^nM$ 및 그 위의 automorphism $A_n$을 쓴다.
+
+1. 임의의 $m\in M$에 대해 $z(F)=m$인 continuous cocycle $z:G_k\to M$가 유일하게 존재함을 증명하라. 존재성에는 finite group $M_n\rtimes\langle A_n\rangle$을 사용하라. Multiplication은 [[Theories/Algebra/SemidirectProduct#Additive Notation|Semidirect Product]]의 convention을 따른다. Finite-level maps의 compatibility와 inverse limit에서 얻는 함수의 연속성도 확인하라.
+2. Evaluation이 $H^1_{\mathrm{unr}}(G_K,M)\cong M/(A-1)M$를 준다는 것을 증명하라. $V=M\otimes_{\mathbb Z_\ell}\mathbb Q_\ell$에 대해서도 $H^1_{\mathrm{unr}}(G_K,V)\cong V/(A-1)V$를 증명하고, coefficient inclusion이 주는 map을 이 두 quotients 사이의 map으로 설명하라.
+3. $M=\mathbb Z_\ell e_1\oplus\mathbb Z_\ell e_2$, $s\ge1$이고 $A=\operatorname{diag}(1,1+\ell^s)$라 하자. Integral 및 rational unramified $H^1$과 그 사이의 map의 kernel을 계산하라. 또한 $z(F)=e_2$인 cocycle의 integral class의 order를 구하고, rational class가 0인지 판정하라.
+
+> [!tip]- 힌트
+> Finite group의 임의의 원소는 $G_k\cong\widehat{\mathbb Z}$에서 출발하는 연속 homomorphism의 $F$에서의 값으로 지정할 수 있다. Uniqueness에는 $F$의 정수 거듭제곱들이 dense임을 사용하라. Rational coefficient의 존재성에는 $\ell^{-N}M$을 사용하라.
+
+
+## Related Pages
+
+- [[Theories/Algebra/LocalField|Local Field]]
+- [[Theories/Algebra/GaloisRepresentation#Inertia Invariants|Inertia Invariants]]
+- [[Theories/Algebra/ContinuousFirstCohomology|Continuous First Cohomology]]
+- [[Theories/Algebra/UnramifiedCohomology|Unramified Cohomology]]
+- [[Theories/Algebra/SemidirectProduct|Semidirect Product]]
+- [[Theories/Topology/TopologicalGroup#Quotient Groups and Quotient Topology|Quotient Topology]]

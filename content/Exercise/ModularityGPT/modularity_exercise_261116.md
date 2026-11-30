@@ -95,6 +95,17 @@ $K$는 number field, $G_K=\operatorname{Gal}(\overline K/K)$, $E/K$는 elliptic 
 >     $\sigma\in\ker \psi$임과 $\sigma(i)=i$, $\sigma\in\operatorname{Gal}(\overline{\mathbb Q}/\mathbb Q(i))$임이 동치이므로 $\ker\psi=\operatorname{Gal}(\overline{\mathbb Q}/\mathbb Q(i))$이고 이의 fixed field는 $\overline{\mathbb Q}^{\ker\psi}=\mathbb Q(i)$이다.
 >     
 >     $C=\mathbb F_3P$는 fixed by $\overline{\mathbb Q}$이나, $P$ 자신은 $\operatorname{conj}(P)=2P\ne P$이므로 $\overline{\mathbb Q}$에 fixed되지 않으니, $P$는 $\mathbb Q$-rational point가 아니다.
+> 
+> 3.
+>     만일 $R=(x,y)$가 $O\ne R\in E_0(\mathbb Q)[3]$이면 $2R=-R=(x,-y)$여야 한다.
+>     먼저 $y\ne0$인 경우를 생각하면 $x=x_{2R}=s_R^2-2x$이므로 $3x=s_R^2=9x^4/4y^2$여야 한다.
+>     곧 $4y^2=3x^3$이나, $y^2=x^3-1$이므로 $x^3-4=0$이다.
+>     $x=0$이면 $y^2=-1$이고, $x^3=4$이면 $x\notin\mathbb Q$이므로 그 어떤 경우에도 $R\not\in E_0(\mathbb Q)$이다.
+>     또한 $y=0$이라면 $R=-R$로부터 $2R=O$가 나와, $3R=O$로부터 $R=O$가 나오니 모순이다.
+>     곧 $E_0(\mathbb Q)[3]=\{O\}$이다. $\square$
+>     
+>     $E_0$에는 $\mathbb Q$-rational $3$-isogeny가 존재하나 $E_0(\mathbb Q)[3]=\{O\}$이다.
+>     즉 **1-3**의 역은 일반적으로 성립하지 않는다.
 
 ## Problem 3. Irreducibility and Absolute Irreducibility
 

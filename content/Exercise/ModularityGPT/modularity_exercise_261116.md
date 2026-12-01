@@ -134,6 +134,19 @@ $K$는 number field, $G_K=\operatorname{Gal}(\overline K/K)$, $E/K$는 elliptic 
 >     즉 $\rho$는 absolutely irreducible이 아니다. $\square$
 >     
 >     이로부터 $H$의 element의 characteristic polynomial이 irreducible함으로부터 $\rho$이 absolutely irreducible임을 얻을 수는 없다.
+> 
+> 2.
+>     Cayley-Hamilton theorem에 의하여 $(r(g)-I)^2$는 $0$이지만 $r(g)-I$는 $0$이 아니다.
+>     그러므로 $r(g)-I$는 rank $1$이고 $W=\ker(r(g)-I)$는 dimension이 $1$이다.
+>     Scalar extension 후에도 $\ker\left(r(g)-I:\overline{\mathbb F_\ell}^2\to\overline{\mathbb F_\ell}^2\right)$는 1차원 공간인 $W\otimes_{\mathbb F_\ell}\overline{\mathbb F_\ell}$이다.
+>     
+>     만일 $r$이 absolutely irreducible이 아니면 $\overline{\mathbb F_\ell}^2$에 $G$-invariant line $L=\overline{\mathbb F_\ell}v$가 존재한다.
+>     이때 $r(g)$의 유일한 eigenvalue가 $1$이므로 $G$는 $L$ 위에서 identity로 작용한다.
+>     곧 $L\subset W\oplus_{\mathbb F_\ell}\overline{\mathbb F_\ell}$이고, 양 변이 모두 1차원이므로 둘은 같아야만 한다. 
+>     
+>     $w\in W$이면 $w\in L,\mathbb F_\ell^2$이다.
+>     $r(g)\in\operatorname{GL}_2(\mathbb F_\ell)$이므로 $r(g)(w)\in \mathbb F_\ell^2$이고, $L$이 $G$-invariant이므로 $r(g)(w)\in L$, 즉 $r(g)(w)\in L\cap \mathbb F_\ell^2=W$가 된다.
+>     그러므로 $W$는 $G$-invariant이므로 $r$ 자체가 reducible representation이어서 모순이다. $\square$
 
 ## References
 

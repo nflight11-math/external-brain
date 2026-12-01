@@ -151,7 +151,7 @@ $K$는 number field, $G_K=\operatorname{Gal}(\overline K/K)$, $E/K$는 elliptic 
 > 3.
 >     $B_7=\overline\rho_{E,3}(\operatorname{Frob}_7)$라고 하자.
 >     그러므로 $N_7=12$, $a_7=-4$가 되어 $p_{B_7}=X^2-a_7X+7=X^2+4X+7=(X-1)^2\in\mathbb F_5[X]$이 된다.
->     [[Exercise/ModularityGPT/modularity_exercise_261109#problem-3-an-explicit-curve-and-residual-frobenius|이전 회차의 **3-3**]]에서 이미 $B_7$이 $I_2$가 아님을 보였으므로 **3-2**에 의하여 $\overline\rho_{E,3}$은 absolutely irreducible이다. $\square$
+>     [[Exercise/ModularityGPT/modularity_exercise_261109#problem-3-an-explicit-curve-and-residual-frobenius|이전 회차의 3-3]]에서 이미 $B_7$이 $I_2$가 아님을 보였으므로 **3-2**에 의하여 $\overline\rho_{E,3}$은 absolutely irreducible이다. $\square$
 
 ## References
 

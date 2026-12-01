@@ -121,6 +121,20 @@ $K$는 number field, $G_K=\operatorname{Gal}(\overline K/K)$, $E/K$는 elliptic 
 > 2. Scalar extension 후 invariant line이 존재한다고 가정하라. 그 line은 $r(g)$의 어느 eigenspace여야 하는가? 그 eigenspace가 이미 $\mathbb F_\ell$ 위에서 정의됨을 이용하라.
 > 3. $5$에서의 Frobenius로 irreducibility를 확인하라. $7$에서 Frobenius가 identity라면 geometric $3$-torsion 전체가 $\mathbb F_7$-rational이다. Lagrange's theorem을 적용하라.
 
+> [!done]- 증명
+> 1.
+>     만일 $\rho:H\to \operatorname{GL}_2(\mathbb F_3)$이 reducible이면 $H$-invariant $\mathbb F_3$-line인 $\mathbb F_3v$가 존재한다.
+>     여기서 $Av\in\mathbb F_3v$여야 하므로 $Av=\lambda v$인 $\lambda\in\mathbb F_3$이 존재하여야 한다.
+>     $A^2=-I$이므로 $\lambda^2=-1$이어야 하나, 그러한 $\lambda$는 없다.
+>     그러니 $\rho$는 reducible이 아니다.
+>     
+>     그러나 $\mathbb F_9$에서는 $\alpha^2+1=0$인 $\alpha\in\mathbb F_9$가 존재한다.
+>     그러니 $V\oplus_{\mathbb F_3}\mathbb F_9\cong\mathbb F_9^2$에서는 $\pm\alpha$에 대응하는 eigenvector $v_\pm$가 존재하고, $\mathbb F_9 v_+\cap\mathbb F_9 v_-=0$이므로 $V\oplus_{\mathbb F_3}\mathbb F_9=\mathbb F_9 v_+\oplus\mathbb F_9 v_-$이다.
+>     $\mathbb F_9v_\pi$ 각각이 $H$-invariant이므로 $\rho_{\mathbb F_9}:H\to\operatorname{GL}_2(\mathbb F_9)$는 reducible이고, 자연스럽게 $\rho_{\overline{\mathbb F_3}}:H\to\operatorname{GL}_2(\overline{\mathbb F_3})$ 역시 reducible이다.
+>     즉 $\rho$는 absolutely irreducible이 아니다. $\square$
+>     
+>     이로부터 $H$의 element의 characteristic polynomial이 irreducible함으로부터 $\rho$이 absolutely irreducible임을 얻을 수는 없다.
+
 ## References
 
 - Andrew Sutherland, [Lecture 5: Isogeny kernels and division polynomials](https://math.mit.edu/classes/18.783/2023/LectureNotes5.pdf), MIT 18.783, Fall 2023, Theorems 5.8 and 5.11 및 Theorem 5.11 직후의 Galois-stability 설명.

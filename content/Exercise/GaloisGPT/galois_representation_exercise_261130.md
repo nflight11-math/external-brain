@@ -44,6 +44,12 @@ $V$를 finite-dimensional continuous $\mathbb Q_\ell$-representation of $G_K$라
 >     
 >     만일 $W\subset V$가 unramified subrepresentation이면 임의의 $w\in W,i\in I_K$에 대하여 $iw=w$이므로 $w\in V^I$가 된다.
 >     따라서 $W\subset V^I$. 그러므로 $V^I$는 maximal unramified subrepresentation of $V$가 된다. $\square$
+> 
+> 3.
+>     만일 $\widetilde{F_1},\widetilde{F_2}\in G_K$가 $F\in G_k$의 lift이면 $\widetilde{F_1}=\widetilde{F_2}i$인 $i\in I_K$가 존재한다.
+>     그러니 임의의 $v\in V^I$에 대해 $\widetilde{F_1}v=\widetilde{F_2}iv=\widetilde{F_2}v$이므로, action on $V^I$는 lift의 선택과는 관계가 없다.
+>     
+>     다만 action of $V$는 lift에 따라 달라질 수 있다.
 
 ## Problem 2. Unramified Cohomology Classes
 

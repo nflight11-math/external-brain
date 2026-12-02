@@ -33,6 +33,17 @@ $V$를 finite-dimensional continuous $\mathbb Q_\ell$-representation of $G_K$라
 >     따라서 임의의 $i\in I_K,$ $g\in G_K$에 대하여 $g^{-1}ig\in I_K$이므로, $v\in V^I$에 대하여 $i\cdot gv=g\cdot g^{-1}igv=gv$가 된다.
 >     즉 $gv\in V^I$가 임의의 $g\in G_K,$ $v\in V^I$에 대하여 성립한다.
 >     $V^I$는 $G_K$-subspace of $V$. $\square$
+> 
+> 2.
+>     $\rho:G_K\to\operatorname{GL}(V^I)$를 주어진 representation $r:G_K\to \operatorname{GL}(V)$의 restriction이라고 하자.
+>     $V$의 기저를 $V^I$의 기저를 확장하여 구성하였을 때, $\rho(g)$의 entry는 $r(g)$의 entry와 같다.
+>     $r$이 연속이므로 $r(g)$의 entry는 모두 연속이며, $\rho(g)$도 그러하므로 $\rho$는 연속이 된다.
+>     
+>     또한 $\overline\rho:G_K/I_K\to \operatorname{GL}(V^I)$를 $\overline\rho:gI_K\to\rho(g)$로 두면 $\pi$가 quotient map이고 $\rho=\overline\rho\circ\pi$이므로 $\overline\rho$가 연속이다.
+>     이를 $\overline\rho:G_k\to\operatorname{GL}(V^I)$로 해석해도 된다.
+>     
+>     만일 $W\subset V$가 unramified subrepresentation이면 임의의 $w\in W,i\in I_K$에 대하여 $iw=w$이므로 $w\in V^I$가 된다.
+>     따라서 $W\subset V^I$. 그러므로 $V^I$는 maximal unramified subrepresentation of $V$가 된다. $\square$
 
 ## Problem 2. Unramified Cohomology Classes
 

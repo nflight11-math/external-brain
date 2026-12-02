@@ -90,7 +90,7 @@ Local field $K/\mathbb Q_p$의 residue field를 $k$라 쓰고, $G_K\to G_k$와 $
 > [!abstract] Definition (Inertia invariants)
 > **Inertia invariants**는 $M^I=M^{I_K}:=\{m\in M:i m=m\text{ for every }i\in I_K\}$이다. 이는 모든 inertia elements가 고정하는 vectors의 $R$-submodule이다.
 
-$F\in G_k$의 **lift**는 projection 아래에서 $F$로 보내지는 원소 $\widetilde F\in G_K$를 뜻한다. $M^I$의 stability와 그 위의 Frobenius action은 [[Exercise/GaloisGPT/galois_representation_exercise_261123#Problem 1. Inertia Invariants and Frobenius|Problem 1]]에서 다룬다. Cohomology classes에 대한 별도의 unramified 조건은 [[Theories/Algebra/UnramifiedCohomology|Unramified Cohomology]]를 참조한다.
+$F\in G_k$의 **lift**는 projection 아래에서 $F$로 보내지는 원소 $\widetilde F\in G_K$를 뜻한다. $M^I$의 stability와 그 위의 Frobenius action은 [[Exercise/GaloisGPT/galois_representation_exercise_261130#Problem 1. Inertia Invariants and Frobenius|Problem 1]]에서 다룬다. Cohomology classes에 대한 별도의 unramified 조건은 [[Theories/Algebra/UnramifiedCohomology|Unramified Cohomology]]를 참조한다.
 
 ### Relation to Extensions
 

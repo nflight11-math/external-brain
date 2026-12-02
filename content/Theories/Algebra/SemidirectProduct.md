@@ -34,4 +34,4 @@ $M$이 finite free $\mathbb Z_\ell$-module이면 $M_n=M/\ell^nM$은 finite addit
 
 ## Exercises
 
-- [[Exercise/GaloisGPT/galois_representation_exercise_261123#Problem 3. Computing Cohomology from Frobenius|Continuous cocycles from finite-level semidirect products]]
+- [[Exercise/GaloisGPT/galois_representation_exercise_261130#Problem 3. Computing Cohomology from Frobenius|Continuous cocycles from finite-level semidirect products]]

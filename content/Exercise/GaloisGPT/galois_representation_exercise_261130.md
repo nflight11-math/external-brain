@@ -10,7 +10,7 @@ tags:
 
 ## Notation
 
-$p\ne\ell$을 primes, $K/\mathbb Q_p$를 finite extension, $k=\mathbb F_q$를 그 residue field라 하자. Algebraic closure $\overline K$와 valuation의 extension을 고정하고 $G_K=\operatorname{Gal}(\overline K/K)$라 쓴다. $I_K$ 및 projection $\pi:G_K\to G_k$는 [[Theories/Algebra/LocalField#Inertia and the Residue Galois Group|local inertia의 exact sequence]]를 따른다. 해당 절의 $G_K/I_K\cong G_k$와 [[Theories/Algebra/LocalField#Maximal Unramified Extension|$G_k\cong\widehat{\mathbb Z}$]]는 증명 없이 사용한다. Quotient에는 [[Theories/Topology/TopologicalGroup#Quotient Groups and Quotient Topology|quotient topology]]를 사용한다. $F\in G_k$는 $x\mapsto x^q$로 작용하는 arithmetic Frobenius이다.
+$p\ne\ell$을 primes, $K/\mathbb Q_p$를 finite extension, $k=\mathbb F_q$를 그 residue field라 하자. Algebraic closure $\overline K$와 valuation의 extension을 고정하고 $G_K=\operatorname{Gal}(\overline K/K)$라 쓴다. $I_K$ 및 projection $\pi:G_K\to G_k$는 [[Theories/Algebra/LocalField#Inertia and the Residue Galois Group|local inertia의 exact sequence]]를 따른다. 해당 절의 $G_K/I_K\cong G_k$와 $G_k\cong\widehat{\mathbb Z}$는 증명 없이 사용한다. Quotient에는 [[Theories/Topology/TopologicalGroup#Quotient Groups and Quotient Topology|quotient topology]]를 사용한다. $F\in G_k$는 $x\mapsto x^q$로 작용하는 arithmetic Frobenius이다.
 
 $R=\mathbb Z_\ell$ 또는 $\mathbb Q_\ell$이고 coefficient modules에는 $\ell$-adic topology를 사용한다. Representations는 연속이라고 가정한다. Unramified representation과 $M^I$는 [[Theories/Algebra/GaloisRepresentation#Inertia Invariants|Inertia Invariants]]의 정의를, cocycles와 $\delta a(g)=ga-a$의 convention은 [[Theories/Algebra/ContinuousFirstCohomology|Continuous First Cohomology]]를 따른다.
 
@@ -26,6 +26,13 @@ $V$를 finite-dimensional continuous $\mathbb Q_\ell$-representation of $G_K$라
 
 > [!tip]- 힌트
 > $I_K$는 위 surjection의 kernel이다. Factorization의 연속성에는 quotient topology를 사용하라. 두 lifts의 quotient는 $I_K$에 속한다.
+
+> [!done]- 증명
+> 1.
+>     $I_K$는 $\pi:G_K\to G_k$의 kernel이므로 normal subgroup of $G_K$이다.
+>     따라서 임의의 $i\in I_K,$ $g\in G_K$에 대하여 $g^{-1}ig\in I_K$이므로, $v\in V^I$에 대하여 $i\cdot gv=g\cdot g^{-1}igv=gv$가 된다.
+>     즉 $gv\in V^I$가 임의의 $g\in G_K,$ $v\in V^I$에 대하여 성립한다.
+>     $V^I$는 $G_K$-subspace of $V$. $\square$
 
 ## Problem 2. Unramified Cohomology Classes
 

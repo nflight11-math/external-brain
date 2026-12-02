@@ -15,7 +15,7 @@ $G$를 profinite group, $R=\mathbb Z_\ell$ 또는 $\mathbb Q_\ell$, $M$을 conti
 > [!abstract] Definition (Restriction)
 > Closed subgroup $H\subset G$에 대해 cocycle의 restriction으로 유도되는 map을 **restriction**이라 한다. 표기는 $\operatorname{res}_H^G:H^1_{\mathrm{cont}}(G,M)\to H^1_{\mathrm{cont}}(H,M)$이며, $[z]\mapsto[z|_H]$이다. Codomain의 coefficient module에는 $G$-action을 $H$에 제한한 action을 사용한다.
 
-Restriction이 cohomology classes 위에서 well-defined인지는 cocycles와 coboundaries를 각각 restriction하여 확인한다. 이 확인은 [[Exercise/GaloisGPT/galois_representation_exercise_261123#Problem 2. Unramified Cohomology Classes|Problem 2]]에 포함되어 있다.
+Restriction이 cohomology classes 위에서 well-defined인지는 cocycles와 coboundaries를 각각 restriction하여 확인한다. 이 확인은 [[Exercise/GaloisGPT/galois_representation_exercise_261130#Problem 2. Unramified Cohomology Classes|Problem 2]]에 포함되어 있다.
 
 ## Inflation
 
@@ -24,7 +24,7 @@ $N\subset G$를 closed normal subgroup이라 하고, 이 절에서는 $N$이 $M$
 > [!abstract] Definition (Inflation with trivial subgroup action)
 > $G/N$ 위의 cocycle과 $\pi$의 합성으로 유도되는 map을 **inflation**이라 한다. 표기는 $\operatorname{inf}:H^1_{\mathrm{cont}}(G/N,M)\to H^1_{\mathrm{cont}}(G,M)$이며, $[\bar z]\mapsto[\bar z\circ\pi]$이다.
 
-이 정의에서는 $N$의 trivial action이라는 가정이 coefficient module을 그대로 사용하는 데 필요하다. General inflation에서는 $M^N$을 사용하지만 여기서는 위의 경우만 다룬다. Inflation의 well-definedness, injectivity 및 restriction과의 관계는 [[Exercise/GaloisGPT/galois_representation_exercise_261123#Problem 2. Unramified Cohomology Classes|Problem 2]]에서 증명한다.
+이 정의에서는 $N$의 trivial action이라는 가정이 coefficient module을 그대로 사용하는 데 필요하다. General inflation에서는 $M^N$을 사용하지만 여기서는 위의 경우만 다룬다. Inflation의 well-definedness, injectivity 및 restriction과의 관계는 [[Exercise/GaloisGPT/galois_representation_exercise_261130#Problem 2. Unramified Cohomology Classes|Problem 2]]에서 증명한다.
 
 ## Unramified Classes
 
@@ -41,5 +41,5 @@ Continuous $G_K$-equivariant map $f:M\to M'$는 cocycles의 합성으로 cohomol
 
 ## Exercises
 
-- [[Exercise/GaloisGPT/galois_representation_exercise_261123#Problem 2. Unramified Cohomology Classes|Inflation, restriction and extensions]]
-- [[Exercise/GaloisGPT/galois_representation_exercise_261123#Problem 3. Computing Cohomology from Frobenius|Computing unramified first cohomology]]
+- [[Exercise/GaloisGPT/galois_representation_exercise_261130#Problem 2. Unramified Cohomology Classes|Inflation, restriction and extensions]]
+- [[Exercise/GaloisGPT/galois_representation_exercise_261130#Problem 3. Computing Cohomology from Frobenius|Computing unramified first cohomology]]

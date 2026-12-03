@@ -64,6 +64,19 @@ $M$을 unramified finite free $R$-representation of $G_K$라 하고, $G_k$-modul
 > [!tip]- 힌트
 > $z|_{I_K}=0$이면 $z(gi)$를 계산하라. $G_K/I_K$로 내려간 함수의 연속성을 확인하라. $I_K$ 위의 모든 coboundaries는 어떤 함수인가?
 
+> [!done]- 증명
+> 1.
+>     우선 $\operatorname{res},\operatorname{inf}$는 모두 $R$-linear map이다.
+>     
+>     또한 $\pi:G_K\to G_k$는 연속이므로 $z\in Z^1_{\operatorname{cont}}(G_k,M)$이면 $z\circ\pi$는 연속이다.
+>     그리고 $(z\circ\pi)(gh)=z(\pi g)+\pi g\cdot z(\pi h)=(z\circ\pi)(g)+g\cdot (z\circ\pi)(h)$이므로 $z\circ\pi\in Z^1_{\operatorname{cont}}(G_K,M)$이다.
+>     만일 $z\in B^1_{\operatorname{cont}}(G_k,M)$이면 $z=\delta m$인 $m\in M$이 존재한다.
+>     이때 $(z\circ\pi)(g)=z(\pi g)=\pi g\cdot m-m=g\cdot m-m$이므로 $z\circ\pi\in B^1_{\operatorname{cont}}(G_K,M)$이다.
+>     그러므로 $[z]\in H^1_{\operatorname{cont}}(G_k,M)$이면 $[z\circ\pi]\in H^1_{\operatorname{cont}}(G_K,M)$이다.
+>     곧, $\operatorname{inf}:H^1_{\operatorname{cont}}(G_k,M)\to H^1_{\operatorname{cont}}(G_K,M)$은 well-defined.
+>     
+>     또한 자명하게 $z\in Z^1_{\operatorname{cont}}(G_K,M)\implies \left.z\right|_{I_K}\in Z^1_{\operatorname{cont}}(I_K,M)$와 $z\in B^1_{\operatorname{cont}}(G_K,M)\implies \left.z\right|_{I_K}\in B^1_{\operatorname{cont}}(I_K,M)$이 성립하므로, $\operatorname{res}: H^1_{\operatorname{cont}}(G_K,M)\to H^1_{\operatorname{cont}}(I_K,M)$도 well-defined. $\square$
+
 ## Problem 3. Computing Cohomology from Frobenius
 
 $M$을 unramified finite free $\mathbb Z_\ell$-representation of $G_K$라 하고 $A\in\operatorname{Aut}_{\mathbb Z_\ell}(M)$를 $F$의 action이라 하자. $M_n=M/\ell^nM$ 및 그 위의 automorphism $A_n$을 쓴다.

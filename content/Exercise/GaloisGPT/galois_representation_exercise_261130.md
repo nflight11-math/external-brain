@@ -95,6 +95,14 @@ $M$을 unramified finite free $R$-representation of $G_K$라 하고, $G_k$-modul
 >     그러므로 $\ker\operatorname{res}\subset\operatorname{im}\operatorname{inf}$.
 >     
 >     즉 $\ker\operatorname{res}=\operatorname{im}\operatorname{inf}$이다. $\square$
+> 
+> 3.
+>     $\rho_z$가 unramified, 즉 $I_K\subset\ker\rho_z$라고 하자.
+>     그러면 이와 임의의 $i\in I_K$에 대하여 $\rho_z(i)$이 항등행렬임, $\left.z\right|_{I_K}=0$임이 모두 동치이다.
+>     그러므로 $\operatorname{res}[z]=0$, 즉 $[z]\in H^1_{\operatorname{unr}}(G_K,M)$임도 동치이다. $\square$
+>     
+>     만일 $z,z'$이 cohomologous하면 $z'-z\in B^1_{\operatorname{cont}}(G_K,M)$이며, 따라서 $z'(g)-z(g)=g\cdot m-m=(\psi(g)-1)m$인 $m$이 존재한다.
+>     $i\in I_K$에 대해서는 $\psi(i)-1=0$이므로 $z'(i)=z(i)=0$. 결론이 변하지는 않는다.
 
 ## Problem 3. Computing Cohomology from Frobenius
 

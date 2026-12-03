@@ -76,6 +76,25 @@ $M$을 unramified finite free $R$-representation of $G_K$라 하고, $G_k$-modul
 >     곧, $\operatorname{inf}:H^1_{\operatorname{cont}}(G_k,M)\to H^1_{\operatorname{cont}}(G_K,M)$은 well-defined.
 >     
 >     또한 자명하게 $z\in Z^1_{\operatorname{cont}}(G_K,M)\implies \left.z\right|_{I_K}\in Z^1_{\operatorname{cont}}(I_K,M)$와 $z\in B^1_{\operatorname{cont}}(G_K,M)\implies \left.z\right|_{I_K}\in B^1_{\operatorname{cont}}(I_K,M)$이 성립하므로, $\operatorname{res}: H^1_{\operatorname{cont}}(G_K,M)\to H^1_{\operatorname{cont}}(I_K,M)$도 well-defined. $\square$
+> 
+> 2.
+>     $[z]\in H^1_{\operatorname{cont}}(G_k,M)$이 $\operatorname{inf}[z]=[z\circ\pi]=0$이라고 하자.
+>     그러면 $z\circ\pi$가 coboundary이므로, 임의의 $g\in G_k$에 대하여 그 lift를 $\widetilde g\in G_K$라고 할 시 $z(g)=z(\pi\widetilde g)=\widetilde g\cdot m-m=g\cdot m-m$인 $m\in M$이 존재한다.
+>     $z$ 역시 coboundary이므로 $[z]=0$이므로, $\ker\operatorname{inf}=0$이다.
+>     곧, $\operatorname{inf}$는 injective. $\square$
+>     
+>     $[z]=\operatorname{inf}[\alpha]=[\alpha\circ\pi]$라고 하자.
+>     $i\in I_K$에 대하여 $\pi(i)=1\in G_k$이고 $\alpha\in Z^1_{\operatorname{cont}}(G_k,M)$이므로 $\alpha(1)=\alpha(1\cdot 1)=\alpha(1)+1\cdot\alpha(1)=2\alpha(1)$이 된다.
+>     즉 $0=\alpha(1)=z(i)$이므로 $\left.z\right|_{I_K}=0$.
+>     $\operatorname{res}[z]=\left[\left.z\right|_{I_K}\right]=0$이므로 $\operatorname{im}\operatorname{imf}\subset\ker\operatorname{res}.$
+>     
+>     반대로 $[z]\in\ker\operatorname{res}$, 즉 $\left.z\right|_{I_K}\in B^1_{\operatorname{cont}}(I_K,M)$이라고 하자.
+>     모든 $m\in M, i\in I_K$에 대해 $\delta m(i)=i\cdot m-m=0$이므로 임의의 $i\in I_K$에 대하여 $z(i)=0$이다.
+>     $z(gi)=z(g)+g\cdot z(i)=z(g)$이므로, $\widetilde z:gI_K\mapsto z(g)$는 잘 정의된 cocycle이고 $z=\widetilde z\circ\pi$이다.
+>     즉 $[z]=\operatorname{inf}[\widetilde z]$이다.
+>     그러므로 $\ker\operatorname{res}\subset\operatorname{im}\operatorname{inf}$.
+>     
+>     즉 $\ker\operatorname{res}=\operatorname{im}\operatorname{inf}$이다. $\square$
 
 ## Problem 3. Computing Cohomology from Frobenius
 

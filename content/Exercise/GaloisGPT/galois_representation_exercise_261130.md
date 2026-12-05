@@ -144,6 +144,16 @@ $M$을 unramified finite free $\mathbb Z_\ell$-representation of $G_K$라 하고
 >     
 >     Coefficient inclusion이 주는 map은 $m+(A-1)M\mapsto m+(A-1)V$이다.
 > 
+> 3.
+>     $A-1=\operatorname{diag}(0,\ell^{s})$이므로, $(A-1)M=\ell^s\mathbb Z_\ell e_2$가 된다.
+>     따라서 $H^1_{\operatorname{unr}}(G_K,M)\cong M/\ell^s\mathbb Z_\ell e_2\cong\mathbb Z_\ell e_1\oplus(\mathbb Z_\ell/\ell^s)e_2$이 성립한다.
+>     $\ell^s$는 $\mathbb Q_\ell$에서는 invertible이므로 $\ell^s\mathbb Q_\ell e_2=\mathbb Q_\ell e_2$이다.
+>     그러므로 $H^1_{\operatorname{unr}}(G_K,V)\cong V/\mathbb Q_\ell e_2\cong\mathbb Q_\ell e_1$이 성립한다.
+>     
+>     이 identification 아래에서 coefficient map은 $(a,b+\ell^n\mathbb Z_\ell)\mapsto a$가 되므로 그 kernel은 정확하게 $(\mathbb Z_\ell/\ell^s)e_2$이 된다.
+>     
+>     마지막으로 $z(F)=e_2$인 cocycle의 integral class의 ordersms $\ell^s$이나, rational class는 $0$이다.
+>     $\delta(\ell^{-s}e_2)(F)=(A-1)\ell^{-s}e_2=e_2$이기 때문에 $z=\delta(\ell^{-s}e_2)$이기 때문이다.
 
 ## Related Pages
 

@@ -130,6 +130,20 @@ $M$을 unramified finite free $\mathbb Z_\ell$-representation of $G_K$라 하고
 >     그러니 $z(g):=(z_n(g))_n\in\varprojlim M_n=M$이 잘 정의되고, 각 $z_n$이 연속이므로 $z$ 역시 그러하다.
 > 
 >     즉, $z(F)=m$인 $z\in Z^1_{\operatorname{cont}}(G_k,M)$가 존재한다. $\square$
+> 
+> 2.
+>     Cocycle의 evaluation map $e:Z^1_{\operatorname{cont}}(G_k,M)\to M$을 $e:z\mapsto z(F)$라고 하자.
+>     그러면 $\delta m\in B^1_{\operatorname{cont}}(G_k,M)$에 대하여, $e(\delta m)=\delta m(F)=F\cdot m-m=Am-m$이다.
+>     그러므로 $\operatorname{ev}:[z]\mapsto z(F)+(A-1)M$이라고 할 수 있으며, 이는 **3-1**에서 보인 바와 같이 surjective이므로 by 1st isomorphism theorem, $\operatorname{ev}:Z^1_{\operatorname{cont}}(G_k,M)\to M/(A-1)M$은 isomorphism이다.
+>     
+>     또한 $\operatorname{inf}:H^1_{\operatorname{cont}}(G_k,M)\to\ker\operatorname{res}=H^1_{\operatorname{inr}}(G_K,M)$은 isomorphism이므로 이 둘의 합성으로부터 $H^1_{\operatorname{unr}}(G_K,M)\cong M/(A-1)M$을 얻을 수 있다. $\square$
+>     
+>     임의의 $v\in V$의 원소는 $\ell^{-N}m$ 꼴로 쓸 수 있다.
+>     그러므로 $z(F)=v$인 continuous cocycle은 $z_m(F)=m$인 continuous cocycle $z_m$에 대하여 $\ell^{-N}z_m$으로 쓸 수 있으며 $Z^1_{\operatorname{cont}}(G_k,V)\cong V$로 볼 수 있다.
+>     이때 coboundaries $Z^1_{\operatorname{cont}}(G_k,V)=(A-1)V$이며, 따라서 위와 같은 방식으로 evaluation map으로부터 $H^1_{\operatorname{unr}}(G_K,V)\cong V/(A-1)V$을 얻을 수도 있다. $\square$
+>     
+>     Coefficient inclusion이 주는 map은 $m+(A-1)M\mapsto m+(A-1)V$이다.
+> 
 
 ## Related Pages
 

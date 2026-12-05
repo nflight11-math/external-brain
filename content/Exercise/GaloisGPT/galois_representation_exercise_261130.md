@@ -109,7 +109,7 @@ $M$을 unramified finite free $R$-representation of $G_K$라 하고, $G_k$-modul
 $M$을 unramified finite free $\mathbb Z_\ell$-representation of $G_K$라 하고 $A\in\operatorname{Aut}_{\mathbb Z_\ell}(M)$를 $F$의 action이라 하자. $M_n=M/\ell^nM$ 및 그 위의 automorphism $A_n$을 쓴다.
 
 1. 임의의 $m\in M$에 대해 $z(F)=m$인 continuous cocycle $z:G_k\to M$가 유일하게 존재함을 증명하라. 존재성에는 finite group $M_n\rtimes\langle A_n\rangle$을 사용하라. Multiplication은 [[Theories/Algebra/SemidirectProduct#Additive Notation|Semidirect Product]]의 convention을 따른다. Finite-level maps의 compatibility와 inverse limit에서 얻는 함수의 연속성도 확인하라.
-2. Evaluation이 $H^1_{\mathrm{unr}}(G_K,M)\cong M/(A-1)M$를 준다는 것을 증명하라. $V=M\otimes_{\mathbb Z_\ell}\mathbb Q_\ell$에 대해서도 $H^1_{\mathrm{unr}}(G_K,V)\cong V/(A-1)V$를 증명하고, coefficient inclusion이 주는 map을 이 두 quotients 사이의 map으로 설명하라.
+2. Evaluation $\operatorname{ev}:[z]\mapsto [z(F)]$이 $H^1_{\mathrm{unr}}(G_K,M)\cong M/(A-1)M$를 준다는 것을 증명하라. $V=M\otimes_{\mathbb Z_\ell}\mathbb Q_\ell$에 대해서도 $H^1_{\mathrm{unr}}(G_K,V)\cong V/(A-1)V$를 증명하고, coefficient inclusion이 주는 map을 이 두 quotients 사이의 map으로 설명하라.
 3. $M=\mathbb Z_\ell e_1\oplus\mathbb Z_\ell e_2$, $s\ge1$이고 $A=\operatorname{diag}(1,1+\ell^s)$라 하자. Integral 및 rational unramified $H^1$과 그 사이의 map의 kernel을 계산하라. 또한 $z(F)=e_2$인 cocycle의 integral class의 order를 구하고, rational class가 0인지 판정하라.
 
 > [!tip]- 힌트

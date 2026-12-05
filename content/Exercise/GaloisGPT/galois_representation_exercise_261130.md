@@ -124,9 +124,11 @@ $M$을 unramified finite free $\mathbb Z_\ell$-representation of $G_K$라 하고
 >     그러면 연속 homomorphism $f_n:G_k\to M_n\rtimes\langle A_n\rangle$을 $f_n(F)=(m_n,A_n)$이 존재한다.
 >     $f_n(g)=(z_n(g),b_n(g))$라고 하면, $(z_n(gh),b_n(gh))=f_n(gh)=f_n(g)f_n(h)=(z_n(g)+b_n(g)z_n(h),b_n(g)b_n(h))$이므로 이의 첫 번째 좌표를 추출하였을 때 $z_n(gh)=z_n(g)+g\cdot z_n(h)$가 성립한다.
 >     따라서 $z_n\in Z^1_{\operatorname{cont}}(G_k,M_n)$이다.
+> 
 >     또한 reduction은 $M_{n+1}\rtimes\langle A_{n+1}\rangle\to M_n\rtimes\langle A_n\rangle$을 유도하고 $(m_{n+1},A_{n+1})$을 $(m_n,A_n)$으로 보낸다.
 >     그러므로 $\operatorname{red}_{n+1,n}\circ f_{n+1}=f_n$이며, 특히 $z_{n+1}(g)\bmod \ell^nM=z_n(g)$이다.
 >     그러니 $z(g):=(z_n(g))_n\in\varprojlim M_n=M$이 잘 정의되고, 각 $z_n$이 연속이므로 $z$ 역시 그러하다.
+> 
 >     즉, $z(F)=m$인 $z\in Z^1_{\operatorname{cont}}(G_k,M)$가 존재한다. $\square$
 
 ## Related Pages

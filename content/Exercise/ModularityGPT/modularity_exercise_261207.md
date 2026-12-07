@@ -30,13 +30,23 @@ $K_f$는 [[Theories/Algebra/ModularFormsAndHeckeOperators#Normalized Eigenforms|
 2. 모든 $\sigma\in G_{\mathbb Q}$에 대해 $\det\rho_{f,\lambda}(\sigma)=\varepsilon(\sigma)\chi_\ell(\sigma)$임을 증명하라. Good primes에서의 equality를 전체 group으로 옮기는 논거를 명시하라. 두 characters의 quotient를 각 finite quotient $(\mathcal O/\mathfrak m_{\mathcal O}^n)^\times$에서 비교해도 된다.
 3. $\mathbb T^{\mathrm{good}}$를 $S_2(\Gamma_0(N),\varepsilon)$의 endomorphisms 중 $1$과 모든 $T_q$, $q\nmid N\ell$, 로 생성되는 $\mathbb Z$-algebra라 하자. $Af=h_f(A)f$로 정의한 eigenvalue map $h_f:\mathbb T^{\mathrm{good}}\to\mathcal O$가 well-defined ring homomorphism임을 증명하라. $\overline h_f$의 kernel $\mathfrak m_f$가 maximal ideal임을 보여라. $\overline h_f$가 미리 정한 $k$ 전체로 surjective라고 가정하지 말라.
 
+> [!tip]- 힌트
+> 1. $2\times2$ matrix의 characteristic polynomial은 trace와 determinant로 쓴다. Integral matrix에서 coefficient reduction은 determinant와 교환한다.
+> 2. Quotient character를 finite unit groups에 보낸 뒤, kernel의 fixed field에서 Chebotarev를 적용하라.
+> 3. Eigenline 위에서 operators의 합과 곱을 계산하라. Finite field의 subring인 image를 조사하라.
+
 ## Problem 2. Chebotarev and Residual Semisimplification
 
-**[알려진 정리의 가정 아래의 귀결]** $k$는 finite field이고 $r_1,r_2:G_{\mathbb Q}\to\operatorname{GL}_2(k)$는 continuous representations라 하자. [[Theories/Algebra/ChebotarevDensity#Class Functions and Quantifiers|Finite set $S$ 밖의 모든 primes]]에서 두 representations는 unramified이며 모든 primes $q\notin S$에 대해 characteristic polynomials가 같다고 가정한다.
+**[알려진 정리의 가정 아래의 귀결]** $k$는 finite field이고 $r_1,r_2:G_{\mathbb Q}\to\operatorname{GL}_2(k)$는 continuous representations라 하자. [[Theories/Algebra/ChebotarevDensity#Class Functions and Quantifiers|Finite set S 밖의 모든 primes]]에서 두 representations는 unramified이며 모든 primes $q\notin S$에 대해 characteristic polynomials가 같다고 가정한다.
 
 1. $H=\ker r_1\cap\ker r_2$가 open normal subgroup임을 보이고, $M=\overline{\mathbb Q}^{H}$ 및 quotient maps를 써서 두 representations를 하나의 finite Galois group $\operatorname{Gal}(M/\mathbb Q)$ 위에서 비교하라.
 2. 모든 $g\in G_{\mathbb Q}$에서 characteristic polynomials가 같음을 증명하라. Chebotarev가 보장하는 것은 원소 자체의 equality인지 conjugacy class의 equality인지 구분하라.
 3. $r_1^{\mathrm{ss}}\cong r_2^{\mathrm{ss}}$를 도출하라. Semisimplification이 characteristic polynomial을 보존하는 이유도 설명하라. 이어서 같은 $\rho_{f,\lambda}$의 서로 다른 stable lattices로 얻는 residual semisimplifications가 isomorphic임을 증명하라.
+
+> [!tip]- 힌트
+> 1. Finite discrete target을 사용하라. 두 kernels의 교집합으로 동시에 factorization하라.
+> 2. Finite quotient의 임의의 conjugacy class를 선택하고 $S$ 밖에서 실현하라.
+> 3. Invariant filtration에 맞춘 basis에서 matrices는 block upper triangular이다.
 
 ## Problem 3. Actual Isomorphism and the Limits of Prime Checks
 
@@ -46,25 +56,10 @@ $K_f$는 [[Theories/Algebra/ModularFormsAndHeckeOperators#Normalized Eigenforms|
 2. $C_3=\langle g:g^3=1\rangle$ 위에서 $g$를 각각 $I_2$, $\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)$로 보내는 두 $\mathbb F_3$-representations를 비교하라. 모든 elements에서 characteristic polynomials는 같지만 representations는 isomorphic이 아님을 증명하고, 1번에서 irreducibility가 쓰인 위치를 설명하라.
 3. $\eta:G_{\mathbb Q}\to\{\pm1\}$를 $\mathbb Q(\sqrt{281})/\mathbb Q$의 nontrivial [[Theories/Algebra/ModularGaloisRepresentation#Quadratic Characters|quadratic character]]라 하자. $s_1=\mathbf1\oplus\mathbf1$, $s_2=\overline\eta\oplus\overline\eta$를 $\mathbb F_3$ 위에서 생각하라. 두 determinants 및 $5,7$에서의 Frobenius polynomials를 비교하고, $11$에서 두 representations를 구별하라. $q\ne281$인 odd prime에서 $\eta(\operatorname{Frob}_q)=(281/q)$를 사용해도 된다. 이를 통해 $5,7$에서의 일치와 1번의 가정 사이의 논리적 차이를 설명하라.
 
-## Hints
-
-### Problem 1
-
-- **(1)** $2\times2$ matrix의 characteristic polynomial은 trace와 determinant로 쓴다. Integral matrix에서 coefficient reduction은 determinant와 교환한다.
-- **(2)** Quotient character를 finite unit groups에 보낸 뒤, kernel의 fixed field에서 Chebotarev를 적용하라.
-- **(3)** Eigenline 위에서 operators의 합과 곱을 계산하라. Finite field의 subring인 image를 조사하라.
-
-### Problem 2
-
-- **(1)** Finite discrete target을 사용하라. 두 kernels의 교집합으로 동시에 factorization하라.
-- **(2)** Finite quotient의 임의의 conjugacy class를 선택하고 $S$ 밖에서 실현하라.
-- **(3)** Invariant filtration에 맞춘 basis에서 matrices는 block upper triangular이다.
-
-### Problem 3
-
-- **(1)** 한쪽 semisimplification이 simple이면 다른 쪽의 composition length는 얼마인가?
-- **(2)** $g$의 image에서 $I_2$를 뺀 matrix의 rank를 비교하라.
-- **(3)** $281$을 $5,7,11$로 나눈 나머지와 각 finite field의 nonzero squares를 조사하라.
+> [!tip]- 힌트
+> 1. 한쪽 semisimplification이 simple이면 다른 쪽의 composition length는 얼마인가?
+> 2. $g$의 image에서 $I_2$를 뺀 matrix의 rank를 비교하라.
+> 3. $281$을 $5,7,11$로 나눈 나머지와 각 finite field의 nonzero squares를 조사하라.
 
 ## References
 

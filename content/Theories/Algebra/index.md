@@ -33,3 +33,10 @@ tags:
 
 ## Multilinear Algebra
 - [[Theories/Algebra/ExteriorPower|Exterior Power]]
+
+## Modular Forms and Representation Comparison
+
+- [[Theories/Algebra/ModularFormsAndHeckeOperators|Modular Forms and Hecke Operators]]
+- [[Theories/Algebra/ModularGaloisRepresentation|Modular Galois Representation]]
+- [[Theories/Algebra/ChebotarevDensity|Chebotarev Density]]
+- [[Theories/Algebra/BrauerNesbitt|Brauer–Nesbitt]]

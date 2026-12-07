@@ -37,7 +37,7 @@ $K_f$는 [[Theories/Algebra/ModularFormsAndHeckeOperators#Normalized Eigenforms|
 
 ## Problem 2. Chebotarev and Residual Semisimplification
 
-**[알려진 정리의 가정 아래의 귀결]** $k$는 finite field이고 $r_1,r_2:G_{\mathbb Q}\to\operatorname{GL}_2(k)$는 continuous representations라 하자. [[Theories/Algebra/ChebotarevDensity#Class Functions and Quantifiers|Finite set S 밖의 모든 primes]]에서 두 representations는 unramified이며 모든 primes $q\notin S$에 대해 characteristic polynomials가 같다고 가정한다.
+**[알려진 정리의 가정 아래의 귀결]** $k$는 finite field이고 $r_1,r_2:G_{\mathbb Q}\to\operatorname{GL}_2(k)$는 continuous representations라 하자. Finite set $S$ [[Theories/Algebra/ChebotarevDensity#Class Functions and Quantifiers|밖의 모든 primes]]에서 두 representations는 unramified이며 모든 primes $q\notin S$에 대해 characteristic polynomials가 같다고 가정한다.
 
 1. $H=\ker r_1\cap\ker r_2$가 open normal subgroup임을 보이고, $M=\overline{\mathbb Q}^{H}$ 및 quotient maps를 써서 두 representations를 하나의 finite Galois group $\operatorname{Gal}(M/\mathbb Q)$ 위에서 비교하라.
 2. 모든 $g\in G_{\mathbb Q}$에서 characteristic polynomials가 같음을 증명하라. Chebotarev가 보장하는 것은 원소 자체의 equality인지 conjugacy class의 equality인지 구분하라.

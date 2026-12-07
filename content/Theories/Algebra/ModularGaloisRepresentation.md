@@ -16,7 +16,7 @@ $f\in S_2(\Gamma_0(N),\varepsilon)$는 [[Theories/Algebra/ModularFormsAndHeckeOp
 
 Primitive $N$-th root of unity $\zeta_N$를 고르면 $\sigma(\zeta_N)=\zeta_N^{\chi_N(\sigma)}$로 continuous character $\chi_N:G_{\mathbb Q}\to(\mathbb Z/N\mathbb Z)^\times$를 정의한다. $\chi_N$은 primitive root의 선택에 의존하지 않는다. Number field embedding $K_f\hookrightarrow L$을 사용하여 $\varepsilon_G=\varepsilon\circ\chi_N:G_{\mathbb Q}\to\mathcal O^\times$를 정의한다. 문맥이 분명하면 $\varepsilon_G$도 $\varepsilon$로 쓴다.
 
-$q\nmid N$에서 이 character는 unramified이고 arithmetic Frobenius에서 $\varepsilon_G(\operatorname{Frob}_q)=\varepsilon(q)$이다. Arithmetic convention과 [[Theories/Algebra/GaloisRepresentation#Cyclotomic Character|$\ell$-adic cyclotomic character]]의 convention을 함께 사용한다.
+$q\nmid N$에서 이 character는 unramified이고 arithmetic Frobenius에서 $\varepsilon_G(\operatorname{Frob}_q)=\varepsilon(q)$이다. Arithmetic convention과 $\ell$[[Theories/Algebra/GaloisRepresentation#Cyclotomic Character|-adic cyclotomic character]]의 convention을 함께 사용한다.
 
 ## Representation Attached to an Eigenform
 
@@ -28,7 +28,7 @@ $q\nmid N$에서 이 character는 unramified이고 arithmetic Frobenius에서 $\
 ## Integral and Residual Representations
 
 > [!abstract] Definition (An $\mathcal O$-lattice)
-> $L^2$의 $\mathcal O$-lattice는 $L$-linear span이 $L^2$인 free rank $2$ $\mathcal O$-submodule $T$이다. $\rho_{f,\lambda}(\sigma)T=T$ for every $\sigma$이면 stable이라 한다. 이는 [[Theories/Algebra/Lattice|$\mathbb Z_\ell$-lattice 정의]]의 finite-coefficient-extension version이다.
+> $L^2$의 $\mathcal O$-lattice는 $L$-linear span이 $L^2$인 free rank $2$ $\mathcal O$-submodule $T$이다. $\rho_{f,\lambda}(\sigma)T=T$ for every $\sigma$이면 stable이라 한다. 이는 $\mathbb Z_\ell$[[Theories/Algebra/Lattice|-lattice 정의]]의 finite-coefficient-extension version이다.
 
 Compact group의 continuous representation에는 stable lattice를 택할 수 있다는 표준 사실을 사용한다. $G_{\mathbb Q}$는 compact이므로 적용할 수 있다. $T$의 basis를 택하면 integral representation의 codomain은 $\operatorname{GL}_2(\mathcal O)$이다.
 

@@ -1,5 +1,5 @@
 ---
-title: "Modularity Exercises 4 — Eigenforms and Residual Comparison"
+title: "Modularity Exercises #4"
 date: 2026-12-07
 tags:
   - exercise
